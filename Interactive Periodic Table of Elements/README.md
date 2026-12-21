@@ -1,1 +1,2 @@
-Interactive Periodic Table of Elements project. Project includes a fully interactive periodic table. Click on any element to view its properties, electron configuration, Bohr's model and electron distribution. This project is done using HTML, CSS and JavaScript
+<img width="1920" height="3771" alt="image" src="https://github.com/user-attachments/assets/f9bef3ba-ee6c-472e-bca9-b3dcaabfa706" />
+
