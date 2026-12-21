@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Classic Sudoku Solver</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <div class="container">
+
+            <header>
+                <h1>Sudoku <span>Solver</span></h1>
+                <p>Challenge your mind. Understand the solution.</p>
+            </header>
+
+            <main>
+
+                <div class="game-info">
+                    <h2>Classic Sudoku</h2>
+                    <p>Select a difficulty and solve the puzzle.</p>
+                </div>
+
+                <!-- Difficulty Selector -->
+                <div class="difficulty">
+                    <label for="difficulty">Difficulty Level</label>
+
+                    <select id="difficulty">
+                        <option value="easy">Easy</option>
+                        <option value="medium">Medium</option>
+                        <option value="hard">Hard</option>
+                        <option value="expert">Expert</option>
+                    </select>
+
+                    <button id="generateBtn">Generate Puzzle</button>
+                </div>
+
+                <!-- Sudoku Board -->
+                <div id="sudoku-board" class="sudoku-board"></div>
+
+                <!-- Algorithm Information -->
+                <div class="algorithm-info">
+
+                    <h3>Solving Visualization</h3>
+
+                    <div class="legend">
+                        <span><i class="current"></i> Current Cell</span>
+                        <span><i class="placed"></i> Accepted</span>
+                        <span><i class="backtrack"></i> Backtracking</span>
+                    </div>
+
+                    <div id="stepMessage" class="step-message">
+                        Select Generate Puzzle or Load Example.
+                    </div>
+
+                    <div class="progress-container">
+                        <div id="progressBar"></div>
+                    </div>
+
+                    <div class="step-count" id="stepCount">
+                        Step 0 / 0
+                    </div>
+
+                </div>
+
+                <!-- Main Controls -->
+                <div class="controls">
+
+                    <button id="solveBtn" class="solve-btn">
+                        Solve Instantly
+                    </button>
+
+                    <button id="validateBtn" class="validate-btn">
+                        Validate
+                    </button>
+
+                    <button id="exampleBtn" class="example-btn">
+                        Load Example
+                    </button>
+
+                    <button id="clearBtn" class="clear-btn">
+                        Clear Board
+                    </button>
+
+                </div>
+
+                <!-- Step Controls -->
+                <div class="step-controls">
+
+                    <button id="previousBtn">⏮ Previous</button>
+
+                    <button id="playBtn">▶ Play</button>
+
+                    <button id="nextBtn">Next ⏭</button>
+
+                </div>
+
+                <div class="instructions">
+                    <h3>How it works</h3>
+
+                    <ul>
+                        <li>Choose a difficulty level.</li>
+                        <li>Generate a new Sudoku puzzle.</li>
+                        <li>Click Solve Instantly or Play.</li>
+                        <li>Use Next and Previous to inspect each step.</li>
+                        <li>Observe how backtracking finds the solution.</li>
+                    </ul>
+                </div>
+
+            </main>
+
+            <footer>
+                CLASSIC SUDOKU SOLVER | © Monish Raja
+            </footer>
+
+        </div>
+
+        <script src="script.js"></script>
+        
+    </body>
+</html>
