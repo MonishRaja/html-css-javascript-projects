@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>LyricFinder | Discover Music</title>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <!-- Animated Background -->
+        <div class="music-background">
+            <span>♫</span>
+            <span>♪</span>
+            <span>♬</span>
+            <span>♩</span>
+            <span>♫</span>
+            <span>♪</span>
+            <span>♬</span>
+            <span>♫</span>
+        </div>
+
+        <!-- Header -->
+        <header>
+            <div class="logo">♫ LyricFinder</div>
+            <p>Discover the worlds behind your favourite music.</p>
+        </header>
+
+        <main>
+
+            <!-- Search Section -->
+            <section class="search-container">
+
+                <h1>Find Your Lyrics</h1>
+
+                <p class="subtitle">
+                    Search your favourite songs and explore their lyrics.
+                </p>
+
+                <form id="lyricsForm">
+
+                    <div class="input-group">
+                        <label for="artist">Artist Name</label>
+
+                        <input
+                            type="text"
+                            id="artist"
+                            placeholder="Enter artist name"
+                            required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label for="song">Song Title</label>
+
+                        <input
+                            type="text"
+                            id="song"
+                            placeholder="Enter song title"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" id="searchBtn">
+                        Search Lyrics ♫
+                    </button>
+
+                </form>
+
+                <p id="status"></p>
+
+            </section>
+
+            <!-- Song Information -->
+            <section class="lyrics-container">
+
+                <h2 id="songHeading">
+                    Your Lyrics Will Appear Here
+                </h2>
+
+                <!-- Album Artwork -->
+                <div class="album-section" id="albumSection">
+
+                    <div class="album-wrapper">
+
+                        <img
+                          id="albumArtwork"
+                          src=""
+                          alt="Album Artwork"
+                        >
+
+                    </div>
+
+                    <p id="albumCaption">Album Artwork</p>
+
+                </div>
+
+                <!-- Lyrics -->
+                <div id="lyrics">
+
+                    <p class="placeholder">
+                        Enter an artist name and song title to
+                        discover your favourite song lyrics.
+                    </p>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>© Monish Raja | LyricFinder</p>
+        </footer>
+
+        <script src="script.js"></script>
+        
+    </body>
+</html>
